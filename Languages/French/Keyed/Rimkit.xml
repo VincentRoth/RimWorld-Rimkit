@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <equippedKit>Équipement de ce colon : {0}</equippedKit>
+  <MedkitUses>Utilisations restantes</MedkitUses>
+  <TendInBed>Se soigner au lit</TendInBed>
+  <TendInBedDesc>Soigne ses propres blessures dans le lit médicalisé le plus proche</TendInBedDesc>
+  <TendTarget>Soigner une cible</TendTarget>
+  <TendTargetDesc>Soigne les blessures des autres</TendTargetDesc>
+  <MedkitTendSelf>Se soigner</MedkitTendSelf>
+  <MedkitTendSelfDesc>Soigne ses propres blessures sur place</MedkitTendSelfDesc>
+  <UseKitForTendJob>Auto</UseKitForTendJob>
+  <UseKitForTendJobDesc>Utilise automatiquement la trousse pour soigner avant de chercher des médicaments</UseKitForTendJobDesc>
+</LanguageData>

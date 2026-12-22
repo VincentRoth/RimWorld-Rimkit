@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SalvagedComponent.label>composant récupéré</SalvagedComponent.label>
+  <SalvagedComponent.description>Des composants endommagés, qui peuvent être réparés à un établi d'assemblage ou à un atelier de fabrication.</SalvagedComponent.description>
+  <UnfinishedKit.label>kit inachevé</UnfinishedKit.label>
+  <UnfinishedKitStuff.label>kit inachevé</UnfinishedKitStuff.label>
+  <MedicineBag.comps.CompMedkit.chargeNoun>médicament</MedicineBag.comps.CompMedkit.chargeNoun>
+  <MedicineBag.comps.CompMedkit.cooldownGerund>en recharge</MedicineBag.comps.CompMedkit.cooldownGerund>
+  <MedicineBag.label>sac de soins</MedicineBag.label>
+  <MedicineBag.description>Permet au porteur de soigner ses blessures ou celles des autres sans avoir besoin d'un lit, mais pas d'opérer. Accélère aussi la guérison.</MedicineBag.description>
+  <MedicalKit.comps.CompMedkit.chargeNoun>médicament</MedicalKit.comps.CompMedkit.chargeNoun>
+  <MedicalKit.comps.CompMedkit.cooldownGerund>en recharge</MedicalKit.comps.CompMedkit.cooldownGerund>
+  <MedicalKit.label>trousse de soins</MedicalKit.label>
+  <MedicalKit.description>Permet au porteur de soigner ses blessures ou celles des autres sans avoir besoin d'un lit, mais pas d'opérer. Accélère aussi la guérison.</MedicalKit.description>
+  <UltraMedKit.comps.CompMedkit.chargeNoun>médicament</UltraMedKit.comps.CompMedkit.chargeNoun>
+  <UltraMedKit.comps.CompMedkit.cooldownGerund>en recharge</UltraMedKit.comps.CompMedkit.cooldownGerund>
+  <UltraMedKit.label>trousse de soins avancée</UltraMedKit.label>
+  <UltraMedKit.description>Permet au porteur de soigner ses blessures ou celles des autres sans avoir besoin d'un lit, mais pas d'opérer. Accélère aussi la guérison.</UltraMedKit.description>
+  <DubsRepairKit.comps.Comp_Repairkit.chargeNoun>composant</DubsRepairKit.comps.Comp_Repairkit.chargeNoun>
+  <DubsRepairKit.comps.Comp_Repairkit.cooldownGerund>en recharge</DubsRepairKit.comps.Comp_Repairkit.cooldownGerund>
+  <DubsRepairKit.label>kit de réparation</DubsRepairKit.label>
+  <DubsRepairKit.description>Permet au porteur de récupérer des pièces sur les bâtiments en panne pendant qu'il les répare ; les chances de réussite dépendent de sa compétence. Le kit contient aussi une réserve de composants et améliore les statistiques de construction.</DubsRepairKit.description>
+</LanguageData>

@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TendSelfWithKit.reportString>soigne ses propres blessures dans TargetA avec une trousse.</TendSelfWithKit.reportString>
+  <BandageOthers.reportString>soigne TargetA avec une trousse.</BandageOthers.reportString>
+  <FixBrokenDownBuildingRepairKit.reportString>remplace les composants cassés de TargetA avec un kit.</FixBrokenDownBuildingRepairKit.reportString>
+</LanguageData>

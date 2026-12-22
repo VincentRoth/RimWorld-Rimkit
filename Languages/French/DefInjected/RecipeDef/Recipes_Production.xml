@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RepairComponent.label>réparer un composant</RepairComponent.label>
+  <RepairComponent.description>Réparer un composant cassé.</RepairComponent.description>
+  <RepairComponent.jobString>Répare un composant.</RepairComponent.jobString>
+</LanguageData>
